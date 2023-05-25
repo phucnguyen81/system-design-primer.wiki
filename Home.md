@@ -1,0 +1,2 @@
+- Performance: fixed environment, e.g. performance for 1 user, for 2 load balancers
+- Scalability: performance for changing environments, e.g performance when users increasing from 1 to 10 to 100
